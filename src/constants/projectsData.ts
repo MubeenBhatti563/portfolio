@@ -1,6 +1,15 @@
 import type { Project } from "@/types";
 
 export const projectsData: Project[] = [
+   {
+    id: 39201,
+    title: "TenantVault",
+    description: "A full-stack multi-tenant SaaS starter built with Next.js, NestJS, Prisma, PostgreSQL, and Material UI. It demonstrates organization registration, tenant-aware authentication, JWT refresh-token rotation, and strict tenant-scoped data access.",
+    tools: "NestJS, NextJS, Prisma, PostgreSQL, MUI",
+    source_code: "https://github.com/MubeenBhatti563/TenantVault",
+    preview: "",
+    image: "/projects/TenantVault.png",
+   },
   {
     id: 39393,
     title: "BankaiSync ChatApp",
